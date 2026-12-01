@@ -67,7 +67,7 @@ header{position:sticky;top:0;z-index:50;background:rgba(251,248,244,.9);backdrop
 .mobile-menu a:hover{background:var(--sand)}
 
 /* ── Hero ── */
-.hero{position:relative;overflow:hidden;background:var(--ink);color:var(--cream)}
+.hero{position:relative;overflow:hidden;color:var(--cream);background-color:var(--ink);background-image:linear-gradient(rgba(20,26,29,.84),rgba(20,26,29,.9)),var(--hero-img,none);background-size:cover;background-position:center}
 .hero::before{content:"";position:absolute;inset:0;opacity:.16;background:radial-gradient(60% 50% at 16% 18%,var(--clay) 0,transparent 60%),radial-gradient(55% 45% at 88% 4%,var(--teal) 0,transparent 60%)}
 .hero::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.028) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.028) 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(180deg,#000,transparent 75%)}
 .hero-grid{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:76px 0}
@@ -135,6 +135,16 @@ header{position:sticky;top:0;z-index:50;background:rgba(251,248,244,.9);backdrop
 .card h3{font-size:1.14rem;margin-top:14px}
 .card p{margin-top:8px;font-size:.95rem;color:rgba(20,26,29,.66)}
 .card .arrow{display:inline-block;margin-top:14px;color:var(--clay);font-weight:700;font-size:.9rem}
+/* service card photo slot (drop image in by filename; solid color shows until then) */
+.card .shot{position:relative;margin:-26px -26px 18px;aspect-ratio:16/10;border-radius:18px 18px 0 0;background-color:#9a6a3f;background-image:var(--img,none);background-size:cover;background-position:center;overflow:hidden}
+.card .shot.s-interior{background-color:#8a5a33}
+.card .shot.s-exterior{background-color:#1b6f7f}
+.card .shot.s-cabinets{background-color:#0f7c76}
+.card .shot.s-drywall{background-color:#3b4a52}
+.card .shot.s-texture{background-color:#6a788a}
+.card .shot.s-remodel{background-color:#9a5a2a}
+.card .shot .chip{position:absolute;left:12px;bottom:12px;width:40px;height:40px;border-radius:11px;display:grid;place-items:center;background:rgba(255,255,255,.94);font-size:1.3rem;box-shadow:var(--shadow)}
+.card .shot .code{position:absolute;right:12px;top:12px;color:#fff;background:rgba(20,26,29,.5);padding:4px 10px;border-radius:999px;font-size:.7rem;font-weight:700;letter-spacing:.12em}
 
 .dark{background:var(--ink);color:var(--cream)}
 .dark .card{background:rgba(255,255,255,.04);border-color:rgba(251,248,244,.1);box-shadow:none}

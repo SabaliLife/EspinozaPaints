@@ -1,59 +1,45 @@
 ESPINOZA PAINTS — WEBSITE (upload set)
 =======================================
 
-These are the ONLY files that go to GitHub / Vercel. Everything here should sit
-at the ROOT of your GitHub repo (index.html at the top level, not inside a folder).
+These files go to GitHub / Vercel. They must sit at the ROOT of the repo
+(index.html at the top level, not inside a folder).
 
-WHAT'S HERE
------------
-index.html ............................ homepage
-interior-painting-tucson.html ......... service page
-exterior-painting-tucson.html ......... service page
-cabinet-refinishing-tucson.html ....... service page
-drywall-repair-tucson.html ............ service page
-popcorn-ceiling-removal-tucson.html ... service page
-light-remodeling-tucson.html .......... service page
-painter-marana.html ................... city page
-painter-oro-valley.html ............... city page
-painter-sahuarita.html ................ city page
-painter-vail.html ..................... city page
-painter-catalina-foothills.html ....... city page
-styles.css ............................ shared design (all colors in :root at top)
-favicon.svg ........................... browser/logo icon
-sitemap.xml ........................... helps Google find every page
-robots.txt ............................ search-engine instructions
+CONTENTS
+--------
+index.html + 6 service pages + 5 city pages .... the site
+styles.css ..................................... shared design (colors in :root at top)
+favicon.svg .................................... logo / browser icon
+sitemap.xml, robots.txt ........................ help Google find every page
+IMAGE-KIT.txt .................................. prompts + filenames for your photos
+README.txt ..................................... this file
 
-TO UPLOAD TO GITHUB
--------------------
-Open this folder, select ALL the files inside, and drag them into your GitHub repo
-("Add file" > "Upload files"). They must land at the repo root.
+STATUS OF THINGS
+----------------
+- Phone (520) 409-5786, email info@espinozapaints.com, domain espinozapaints.com: DONE.
+- Quote form: WIRED to your Formspree (https://formspree.io/f/mrpqwvgr). It will send
+  real emails once the site is live on your domain and you've confirmed the form in
+  Formspree. (We'll verify this together.)
+- Vercel Analytics: script tag already on every page — just turn on Analytics in Vercel.
+- Images: the homepage hero and the 6 service cards pull in photos BY FILENAME. Until
+  you add them, a solid color block shows (never looks broken). See IMAGE-KIT.txt for
+  the exact filenames, sizes, and ChatGPT prompts. Drop the .jpg files in this folder.
+- Gallery / before-after: removed for now — we'll add them back with REAL job photos.
+
+UPLOAD TO GITHUB
+----------------
+Open this folder, select ALL files inside (including any .jpg photos you've added),
+and upload them to the repo root ("Add file" > "Upload files").
 
 FIX THE VERCEL BUILD (one time)
 -------------------------------
-Your first deploy failed because the old draft had a package.json that made Vercel
-try to build a Next.js app. This upload set has NO package.json, so a fresh upload
-should deploy as a plain static site. To be safe:
-  Vercel > your project > Settings > Build and Deployment
+This set has NO package.json, so Vercel should deploy it as a static site. To be safe:
+  Vercel > project > Settings > Build and Deployment
     - Framework Preset: Other
-    - Build Command: (leave blank / override off)
-    - Output Directory: (leave blank)
+    - Build Command: blank (override off)
+    - Output Directory: blank
   Save, then Deployments > Redeploy.
 
-STILL TO DO BEFORE / AFTER LAUNCH
----------------------------------
-1. QUOTE FORM: create a free form at formspree.io, copy your form ID, and in
-   index.html replace YOUR_FORMSPREE_ID (in the form's "action") with it.
-   Until then, the form opens the visitor's email app addressed to you.
-2. EMAIL: info@espinozapaints.com is used on the site — set up that mailbox
-   (or point Formspree at whatever inbox you want leads to go to).
-3. PHOTOS: replace the gallery placeholder tiles in index.html with real
-   before/after job photos.
-4. VERCEL ANALYTICS: each page already includes the analytics script tag.
-   Just turn on "Analytics" in your Vercel project to start collecting data.
-5. GOOGLE: after launch, set up a free Google Business Profile and submit
-   sitemap.xml in Google Search Console — biggest driver of local calls.
-
-BRAND
------
-Name: Espinoza Paints  |  Phone: (520) 409-5786  |  www.espinozapaints.com
-Colors: copper + teal on charcoal (edit them in the :root block of styles.css).
+CHANGING COLORS
+---------------
+All colors live in the :root block at the top of styles.css
+(--clay = copper, --teal = teal, --ink = charcoal). Change them once; every page updates.
