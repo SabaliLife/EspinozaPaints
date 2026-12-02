@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css');
 /* ════════════════════════════════════════════════════════════
    Espinoza Paints — shared stylesheet
    Brand palette: copper + teal on charcoal (edit in :root below).
@@ -302,6 +303,15 @@ footer a:hover{color:var(--clay)}
 .callbar a{flex:1;border-radius:999px;padding:13px;text-align:center;font-weight:700;font-size:.9rem}
 .callbar .call{border:1px solid rgba(251,248,244,.3);color:var(--cream)}
 .callbar .quote{background:var(--clay);color:#fff}
+
+/* icon colors */
+.hero-card .em{color:var(--clay-light)}
+.info .ic{color:var(--teal-dark)}
+.shot .chip{color:var(--ink)}
+.card .em{color:var(--clay)}
+.partner .spark{color:#ffd27a}
+.hero-sub .ic{color:var(--teal)}
+.fa-solid,.fa-regular{line-height:1}
 
 /* ── Responsive ── */
 @media(max-width:880px){
