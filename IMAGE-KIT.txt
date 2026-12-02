@@ -1,0 +1,42 @@
+ESPINOZA PAINTS — IMAGE KIT
+===========================
+Your real job photos are already in the site:
+  - Hero background ............ work-open-living.jpg
+  - Our Work gallery (5 pics) .. work-media-wall.jpg, work-open-living.jpg,
+                                 work-kitchen.jpg, work-living.jpg, work-hallway.jpg
+  - Interior Painting card ..... work-living.jpg
+  - Cabinet Refinishing card ... work-kitchen.jpg
+  - Light Remodeling card ...... work-media-wall.jpg
+
+You can rename these later — just rename the file AND update the matching name in
+index.html / styles.css (find & replace the old name). Shrink any large photos at
+https://tinypng.com so pages load fast.
+
+ONLY 3 SERVICE CARDS STILL NEED AN IMAGE (they show a solid color block until added).
+Generate these with ChatGPT if you don't have a real photo yet. Save each with the
+EXACT filename, drop it in the folder next to index.html.
+
+STYLE — paste at the start of every prompt:
+"Photorealistic, natural warm Arizona daylight, Southwest desert residential setting,
+clean and professional, sharp realistic detail, landscape orientation, NO text, NO
+logos, NO watermarks."
+
+--------------------------------------------------------------------
+FILENAME: exterior.jpg     (Exterior Painting card)   ~1200 x 750
+PROMPT: Close-up of a professionally painted stucco house exterior in Arizona, a crisp
+two-tone color line where the wall meets the trim, an aluminum ladder leaning nearby,
+warm desert sunlight, clean and sharp, no people.
+
+FILENAME: drywall.jpg      (Drywall Repair & Install card)   ~1200 x 750
+PROMPT: Interior wall with a smooth, freshly patched and sanded drywall repair, a
+taping knife and joint compound on a tray nearby, clean construction detail, soft
+daylight, professional, no people.
+
+FILENAME: texture.jpg      (Texture & Popcorn Removal card)   ~1200 x 750
+PROMPT: Bright room with a smooth, freshly finished flat white ceiling (popcorn texture
+removed) and clean modern knockdown-textured walls, natural light, professional photo.
+
+--------------------------------------------------------------------
+TIP: As your dad finishes more jobs, send me the photos and I'll add them straight into
+the Our Work gallery — and we can add a before/after slider once you have matching
+before + after shots of the same room.
