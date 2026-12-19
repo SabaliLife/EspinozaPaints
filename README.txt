@@ -1,45 +1,41 @@
-ESPINOZA PAINTS — WEBSITE (upload set)
-=======================================
+ESPINOZA PAINTING & DRYWALL — WEBSITE (upload set)
+===================================================
+Redesigned to match the approved master concept: charcoal + deep-teal + copper +
+rose-gold, house-shaped service frames, trust row, 4-step process, Arizona service
+emblem, real-photo gallery. All files sit at the ROOT of the GitHub repo.
 
-These files go to GitHub / Vercel. They must sit at the ROOT of the repo
-(index.html at the top level, not inside a folder).
+WHAT CHANGED (this handoff pass)
+--------------------------------
+- New dark master palette site-wide (charcoal #111516, deep teal #07565B, teal
+  #15999D, copper #B87958, rose gold #E8B99A, ivory #F5EDE3) — all colors live in
+  the :root block at the top of styles.css.
+- Hero now uses the desert-home photo (hero.jpg) with dark overlay + estimate CTA.
+- Six services shown as rose-gold house-shaped frames with HTML titles (not baked
+  into images). Images: interior/exterior/cabinets/drywall/texture/remodel.jpg.
+- Trust row, "Our Process" (4 steps), and an Arizona "Proudly Serving Tucson" emblem.
+- Our Work gallery uses the sharper first-pass real photos (work-*.jpg, ~1000px) with
+  WebP copies supplied. Generated artwork is used only as service illustrations.
+- Brand name updated to "Espinoza Painting & Drywall — A Family Company".
 
-CONTENTS
---------
-index.html + 6 service pages + 5 city pages .... the site
-styles.css ..................................... shared design (colors in :root at top)
-favicon.svg .................................... logo / browser icon
-sitemap.xml, robots.txt ........................ help Google find every page
-IMAGE-KIT.txt .................................. prompts + filenames for your photos
-README.txt ..................................... this file
+LOGO — drop yours in
+--------------------
+The header/footer currently use a simple SVG mark as a placeholder. In index.html
+there's a comment: "LOGO SLOT". When you add your logo file to this folder (ideally a
+transparent PNG or SVG named logo.png / logo.svg), tell me and I'll swap the mark for
+<img class="logo-img" src="logo.png" alt="Espinoza Painting & Drywall">. (CSS for
+.logo-img is already in styles.css.)
 
-STATUS OF THINGS
-----------------
-- Phone (520) 409-5786, email info@espinozapaints.com, domain espinozapaints.com: DONE.
-- Quote form: WIRED to your Formspree (https://formspree.io/f/mrpqwvgr). It will send
-  real emails once the site is live on your domain and you've confirmed the form in
-  Formspree. (We'll verify this together.)
-- Vercel Analytics: script tag already on every page — just turn on Analytics in Vercel.
-- Images: the homepage hero and the 6 service cards pull in photos BY FILENAME. Until
-  you add them, a solid color block shows (never looks broken). See IMAGE-KIT.txt for
-  the exact filenames, sizes, and ChatGPT prompts. Drop the .jpg files in this folder.
-- Gallery / before-after: removed for now — we'll add them back with REAL job photos.
+STILL OPEN / NOTES
+------------------
+- Real-photo passes: originals + first-pass + enhanced were supplied; the site uses
+  first-pass. Neither enhancement was "approved" — send sharper originals anytime.
+- Form is wired to Formspree (https://formspree.io/f/mrpqwvgr). Verify after deploy.
+- Vercel Analytics tag is on every page; just enable Analytics in the project.
 
-UPLOAD TO GITHUB
-----------------
-Open this folder, select ALL files inside (including any .jpg photos you've added),
-and upload them to the repo root ("Add file" > "Upload files").
-
-FIX THE VERCEL BUILD (one time)
--------------------------------
-This set has NO package.json, so Vercel should deploy it as a static site. To be safe:
-  Vercel > project > Settings > Build and Deployment
-    - Framework Preset: Other
-    - Build Command: blank (override off)
-    - Output Directory: blank
-  Save, then Deployments > Redeploy.
-
-CHANGING COLORS
+UPLOAD + DEPLOY
 ---------------
-All colors live in the :root block at the top of styles.css
-(--clay = copper, --teal = teal, --ink = charcoal). Change them once; every page updates.
+1. Upload everything in this folder to the GitHub repo root.
+2. Vercel > Settings > Build and Deployment: Framework Preset = Other, Build Command
+   blank, Output Directory blank. Save, Redeploy. (No package.json here = static.)
+
+Contact on site: (520) 409-5786 · info@espinozapaints.com · www.EspinozaPaints.com
