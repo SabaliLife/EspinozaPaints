@@ -1,4 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Cormorant+Garamond:wght@600;700&display=swap');
 /* ════════════════════════════════════════════════════════════
    Espinoza Painting & Drywall — master design system
    Palette: charcoal / deep-teal / teal / copper / rose-gold / ivory
@@ -73,7 +72,8 @@ header{position:sticky;top:0;z-index:50;background:rgba(13,16,17,.86);backdrop-f
 
 /* ── Hero (image + overlay) ── */
 .hero{position:relative;overflow:hidden;background:var(--char3)}
-.hero .bg{position:absolute;inset:0;background:var(--hero-img) center/cover no-repeat;}
+.hero .bg{position:absolute;inset:0;background:image-set(url('hero.webp') type('image/webp'),url('hero.jpg') type('image/jpeg')) center/cover no-repeat;}
+@media(max-width:760px){.hero .bg{background-image:image-set(url('hero-mobile.webp') type('image/webp'),url('hero-mobile.jpg') type('image/jpeg'))}}
 .hero .scrim{position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,13,14,.94) 0%,rgba(10,13,14,.82) 42%,rgba(10,13,14,.35) 100%),linear-gradient(0deg,rgba(10,13,14,.6),transparent 55%)}
 .hero .wrap{position:relative;padding:92px 20px 100px;max-width:var(--max)}
 .hero .inner{max-width:40rem}
@@ -306,3 +306,20 @@ footer a:hover{color:var(--copper)}
 .estmark .m b{display:block;color:var(--ivory);font-size:.94rem}
 .estmark .m span{font-size:.82rem;color:var(--muted)}
 @media(max-width:880px){.why-grid{grid-template-columns:1fr 1fr}.estmark{gap:16px}.estmark .m{flex:1 1 44%}}
+
+/* ── Nav dropdowns (Services / Service Areas) ── */
+.has-drop{position:relative;display:flex;align-items:center}
+.car{font-size:.62em;opacity:.75;margin-left:3px;position:relative;top:-1px}
+.drop{position:absolute;top:100%;left:50%;transform:translateX(-50%) translateY(8px);min-width:232px;background:var(--char2);border:1px solid var(--line);border-radius:14px;padding:8px;display:flex;flex-direction:column;gap:2px;opacity:0;visibility:hidden;transition:opacity .16s ease,transform .16s ease;box-shadow:0 24px 54px rgba(0,0,0,.5);z-index:60}
+.has-drop:hover>.drop,.has-drop:focus-within>.drop{opacity:1;visibility:visible;transform:translateX(-50%) translateY(3px)}
+.drop a{padding:10px 14px;border-radius:9px;color:var(--ivory);font-size:.92rem;font-weight:600;white-space:nowrap;transition:background .14s,color .14s}
+.drop a::after{display:none!important}
+.drop a:hover{background:rgba(232,185,154,.12);color:var(--rose)}
+.drop-wide{min-width:440px;flex-flow:row wrap;padding:12px}
+.drop-wide a{flex:0 0 calc(50% - 4px)}
+.has-drop::after{content:"";position:absolute;top:100%;left:0;right:0;height:12px}
+/* mobile grouped menu */
+.mm-group{border-top:1px solid var(--line);padding:4px 0 8px}
+.mm-group:first-child{border-top:0}
+.mm-h{display:block;padding:14px 20px 6px;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--copper);font-weight:700}
+.mobile-menu .mm-group a{padding:9px 20px 9px 34px;font-size:.95rem}

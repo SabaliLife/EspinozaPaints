@@ -9,6 +9,9 @@
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="https://www.espinozapaints.com/cabinet-refinishing-tucson.html" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Cormorant+Garamond:wght@600;700&display=swap" />
 <link rel="stylesheet" href="styles.css" />
 <meta property="og:image" content="https://www.espinozapaints.com/og-card.jpg" />
 <meta property="og:image:width" content="1200" />
@@ -35,20 +38,66 @@
       <img class="logo-img" src="logo.png" alt="Espinoza Painting & Drywall" />
     </a>
     <nav class="nav-links">
-      <a class="lnk" href="index.html#services">Services</a>
-      <a class="lnk" href="index.html#why">Why Us</a>
-      <a class="lnk" href="index.html#process">Process</a>
-      <a class="lnk" href="index.html#areas">Areas</a>
+      <div class="has-drop">
+        <a class="lnk drop-toggle" href="index.html#services">Services <span class="car">▾</span></a>
+        <div class="drop">
+      <a href="interior-painting-tucson.html">Interior Painting</a>
+      <a href="exterior-painting-tucson.html">Exterior Painting</a>
+      <a href="cabinet-refinishing-tucson.html">Cabinet Refinishing</a>
+      <a href="drywall-repair-tucson.html">Drywall Repair &amp; Install</a>
+      <a href="popcorn-ceiling-removal-tucson.html">Texture &amp; Popcorn Removal</a>
+      <a href="light-remodeling-tucson.html">Light Remodeling</a>
+        </div>
+      </div>
+      <div class="has-drop">
+        <a class="lnk drop-toggle" href="index.html#areas">Service Areas <span class="car">▾</span></a>
+        <div class="drop drop-wide">
+      <a href="index.html">Tucson</a>
+      <a href="painter-oro-valley.html">Oro Valley</a>
+      <a href="painter-catalina-foothills.html">Catalina Foothills</a>
+      <a href="painter-casas-adobes.html">Casas Adobes</a>
+      <a href="painter-tanque-verde.html">Tanque Verde</a>
+      <a href="painter-marana.html">Marana</a>
+      <a href="painter-catalina.html">Catalina</a>
+      <a href="painter-saddlebrooke.html">SaddleBrooke</a>
+      <a href="painter-vail.html">Vail</a>
+      <a href="painter-rita-ranch.html">Rita Ranch</a>
+      <a href="painter-corona-de-tucson.html">Corona de Tucson</a>
+      <a href="painter-sahuarita.html">Sahuarita</a>
+      <a href="painter-green-valley.html">Green Valley</a>
+        </div>
+      </div>
+      <a class="lnk" href="index.html#work">Our Work</a>
       <a class="nav-phone" href="tel:5204095786">(520) 409-5786</a>
       <a class="nav-cta" href="index.html#quote">Get a Free Quote</a>
     </nav>
     <button class="menu-btn" aria-label="Menu" onclick="toggleMenu()"><svg class="svgi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
   <div class="mobile-menu" id="mobileMenu">
-    <a href="index.html#services" onclick="toggleMenu()">Services</a>
-    <a href="index.html#why" onclick="toggleMenu()">Why Us</a>
-    <a href="index.html#process" onclick="toggleMenu()">Process</a>
-    <a href="index.html#areas" onclick="toggleMenu()">Areas</a>
+    <div class="mm-group"><span class="mm-h">Services</span>
+      <a href="interior-painting-tucson.html" onclick="toggleMenu()">Interior Painting</a>
+      <a href="exterior-painting-tucson.html" onclick="toggleMenu()">Exterior Painting</a>
+      <a href="cabinet-refinishing-tucson.html" onclick="toggleMenu()">Cabinet Refinishing</a>
+      <a href="drywall-repair-tucson.html" onclick="toggleMenu()">Drywall Repair &amp; Install</a>
+      <a href="popcorn-ceiling-removal-tucson.html" onclick="toggleMenu()">Texture &amp; Popcorn Removal</a>
+      <a href="light-remodeling-tucson.html" onclick="toggleMenu()">Light Remodeling</a>
+    </div>
+    <div class="mm-group"><span class="mm-h">Service Areas</span>
+      <a href="index.html" onclick="toggleMenu()">Tucson</a>
+      <a href="painter-oro-valley.html" onclick="toggleMenu()">Oro Valley</a>
+      <a href="painter-catalina-foothills.html" onclick="toggleMenu()">Catalina Foothills</a>
+      <a href="painter-casas-adobes.html" onclick="toggleMenu()">Casas Adobes</a>
+      <a href="painter-tanque-verde.html" onclick="toggleMenu()">Tanque Verde</a>
+      <a href="painter-marana.html" onclick="toggleMenu()">Marana</a>
+      <a href="painter-catalina.html" onclick="toggleMenu()">Catalina</a>
+      <a href="painter-saddlebrooke.html" onclick="toggleMenu()">SaddleBrooke</a>
+      <a href="painter-vail.html" onclick="toggleMenu()">Vail</a>
+      <a href="painter-rita-ranch.html" onclick="toggleMenu()">Rita Ranch</a>
+      <a href="painter-corona-de-tucson.html" onclick="toggleMenu()">Corona de Tucson</a>
+      <a href="painter-sahuarita.html" onclick="toggleMenu()">Sahuarita</a>
+      <a href="painter-green-valley.html" onclick="toggleMenu()">Green Valley</a>
+    </div>
+    <a href="index.html#work" onclick="toggleMenu()">Our Work</a>
     <a href="index.html#quote" onclick="toggleMenu()">Get a Free Quote</a>
   </div>
 </header>
@@ -88,7 +137,28 @@
     </div>
 
     <span class="eyebrow" style="margin-top:48px;display:inline-block">Common Questions</span>
+    <div class="prose">
+      <h2>How we refinish your cabinets</h2>
+      <p>Refinishing gives you a factory-smooth, durable finish without the cost or mess of new cabinets:</p>
+    </div>
+    <ul class="checks">
+      <li>Remove &amp; label &mdash; doors, drawer fronts and hardware come off and are labeled so everything goes back exactly right.</li>
+      <li>Clean &amp; sand &mdash; every surface is degreased, scuff-sanded and filled as needed so the new finish bonds properly.</li>
+      <li>Prime &mdash; a quality bonding primer goes on first, the key to a finish that won't peel or chip.</li>
+      <li>Spray the finish &mdash; multiple thin coats of durable enamel, sprayed for a smooth, even surface with no brush marks.</li>
+      <li>Reinstall &amp; adjust &mdash; doors and hardware go back on, hinges are adjusted, and everything is aligned and cured.</li>
+    </ul>
+    <div class="prose">
+      <h3>What affects the price</h3>
+      <p>Cabinet pricing is driven by the number of doors, drawers and cabinet boxes, the finish you choose, the condition of the existing cabinets, and whether you're adding new hardware. We'll count everything and give you a written quote after a quick look at your kitchen.</p>
+      <h3>A finish built to last</h3>
+      <p>Kitchen cabinets get touched, wiped and bumped daily. The bonding primer and durable enamel we use are what keep the finish from chipping, so your refreshed kitchen still looks great years down the road.</p>
+    </div>
+
     <div class="faq">
+      <details><summary>How long does cabinet refinishing take?</summary><p>Most kitchens take several days from start to finish, depending on the number of doors and the finish. We'll give you a realistic timeline with your quote.</p></details>
+      <details><summary>Can I use my kitchen during the project?</summary><p>Mostly yes &mdash; the cabinet boxes stay in place, and doors and drawers come back once the finish has cured. We'll let you know which days to plan around.</p></details>
+      
       <details><summary>Is refinishing cabinets cheaper than replacing them?</summary><p>Much cheaper — typically a fraction of the cost of new cabinets. If your boxes are structurally sound, refinishing gives you a brand-new look without the price or demolition.</p></details>
       <details><summary>How durable is the finish?</summary><p>We clean, sand, prime with a bonding primer, and apply durable cabinet-grade coatings so the finish stands up to daily kitchen use, cleaning, and humidity.</p></details>
       <details><summary>Can I change the cabinet color?</summary><p>Yes — go from dark oak to bright white, a modern gray, or any color you like. We match your kitchen's style and finish cleanly around hardware.</p></details>
@@ -130,11 +200,18 @@
       <li><a href="light-remodeling-tucson.html">Light Remodeling</a></li>
     </ul></div>
     <div><h4>Areas Served</h4><ul>
-      <li><a href="painter-marana.html">Marana</a></li>
       <li><a href="painter-oro-valley.html">Oro Valley</a></li>
-      <li><a href="painter-sahuarita.html">Sahuarita</a></li>
-      <li><a href="painter-vail.html">Vail</a></li>
       <li><a href="painter-catalina-foothills.html">Catalina Foothills</a></li>
+      <li><a href="painter-casas-adobes.html">Casas Adobes</a></li>
+      <li><a href="painter-tanque-verde.html">Tanque Verde</a></li>
+      <li><a href="painter-marana.html">Marana</a></li>
+      <li><a href="painter-catalina.html">Catalina</a></li>
+      <li><a href="painter-saddlebrooke.html">SaddleBrooke</a></li>
+      <li><a href="painter-vail.html">Vail</a></li>
+      <li><a href="painter-rita-ranch.html">Rita Ranch</a></li>
+      <li><a href="painter-corona-de-tucson.html">Corona de Tucson</a></li>
+      <li><a href="painter-sahuarita.html">Sahuarita</a></li>
+      <li><a href="painter-green-valley.html">Green Valley</a></li>
     </ul></div>
     <div><h4>Get in Touch</h4><ul>
       <li><a href="tel:5204095786">(520) 409-5786</a></li>

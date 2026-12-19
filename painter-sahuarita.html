@@ -9,6 +9,9 @@
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="https://www.espinozapaints.com/painter-sahuarita.html" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Cormorant+Garamond:wght@600;700&display=swap" />
 <link rel="stylesheet" href="styles.css" />
 <meta property="og:image" content="https://www.espinozapaints.com/og-card.jpg" />
 <meta property="og:image:width" content="1200" />
@@ -29,20 +32,66 @@
       <img class="logo-img" src="logo.png" alt="Espinoza Painting & Drywall" />
     </a>
     <nav class="nav-links">
-      <a class="lnk" href="index.html#services">Services</a>
-      <a class="lnk" href="index.html#why">Why Us</a>
-      <a class="lnk" href="index.html#process">Process</a>
-      <a class="lnk" href="index.html#areas">Areas</a>
+      <div class="has-drop">
+        <a class="lnk drop-toggle" href="index.html#services">Services <span class="car">▾</span></a>
+        <div class="drop">
+      <a href="interior-painting-tucson.html">Interior Painting</a>
+      <a href="exterior-painting-tucson.html">Exterior Painting</a>
+      <a href="cabinet-refinishing-tucson.html">Cabinet Refinishing</a>
+      <a href="drywall-repair-tucson.html">Drywall Repair &amp; Install</a>
+      <a href="popcorn-ceiling-removal-tucson.html">Texture &amp; Popcorn Removal</a>
+      <a href="light-remodeling-tucson.html">Light Remodeling</a>
+        </div>
+      </div>
+      <div class="has-drop">
+        <a class="lnk drop-toggle" href="index.html#areas">Service Areas <span class="car">▾</span></a>
+        <div class="drop drop-wide">
+      <a href="index.html">Tucson</a>
+      <a href="painter-oro-valley.html">Oro Valley</a>
+      <a href="painter-catalina-foothills.html">Catalina Foothills</a>
+      <a href="painter-casas-adobes.html">Casas Adobes</a>
+      <a href="painter-tanque-verde.html">Tanque Verde</a>
+      <a href="painter-marana.html">Marana</a>
+      <a href="painter-catalina.html">Catalina</a>
+      <a href="painter-saddlebrooke.html">SaddleBrooke</a>
+      <a href="painter-vail.html">Vail</a>
+      <a href="painter-rita-ranch.html">Rita Ranch</a>
+      <a href="painter-corona-de-tucson.html">Corona de Tucson</a>
+      <a href="painter-sahuarita.html">Sahuarita</a>
+      <a href="painter-green-valley.html">Green Valley</a>
+        </div>
+      </div>
+      <a class="lnk" href="index.html#work">Our Work</a>
       <a class="nav-phone" href="tel:5204095786">(520) 409-5786</a>
       <a class="nav-cta" href="index.html#quote">Get a Free Quote</a>
     </nav>
     <button class="menu-btn" aria-label="Menu" onclick="toggleMenu()"><svg class="svgi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
   <div class="mobile-menu" id="mobileMenu">
-    <a href="index.html#services" onclick="toggleMenu()">Services</a>
-    <a href="index.html#why" onclick="toggleMenu()">Why Us</a>
-    <a href="index.html#process" onclick="toggleMenu()">Process</a>
-    <a href="index.html#areas" onclick="toggleMenu()">Areas</a>
+    <div class="mm-group"><span class="mm-h">Services</span>
+      <a href="interior-painting-tucson.html" onclick="toggleMenu()">Interior Painting</a>
+      <a href="exterior-painting-tucson.html" onclick="toggleMenu()">Exterior Painting</a>
+      <a href="cabinet-refinishing-tucson.html" onclick="toggleMenu()">Cabinet Refinishing</a>
+      <a href="drywall-repair-tucson.html" onclick="toggleMenu()">Drywall Repair &amp; Install</a>
+      <a href="popcorn-ceiling-removal-tucson.html" onclick="toggleMenu()">Texture &amp; Popcorn Removal</a>
+      <a href="light-remodeling-tucson.html" onclick="toggleMenu()">Light Remodeling</a>
+    </div>
+    <div class="mm-group"><span class="mm-h">Service Areas</span>
+      <a href="index.html" onclick="toggleMenu()">Tucson</a>
+      <a href="painter-oro-valley.html" onclick="toggleMenu()">Oro Valley</a>
+      <a href="painter-catalina-foothills.html" onclick="toggleMenu()">Catalina Foothills</a>
+      <a href="painter-casas-adobes.html" onclick="toggleMenu()">Casas Adobes</a>
+      <a href="painter-tanque-verde.html" onclick="toggleMenu()">Tanque Verde</a>
+      <a href="painter-marana.html" onclick="toggleMenu()">Marana</a>
+      <a href="painter-catalina.html" onclick="toggleMenu()">Catalina</a>
+      <a href="painter-saddlebrooke.html" onclick="toggleMenu()">SaddleBrooke</a>
+      <a href="painter-vail.html" onclick="toggleMenu()">Vail</a>
+      <a href="painter-rita-ranch.html" onclick="toggleMenu()">Rita Ranch</a>
+      <a href="painter-corona-de-tucson.html" onclick="toggleMenu()">Corona de Tucson</a>
+      <a href="painter-sahuarita.html" onclick="toggleMenu()">Sahuarita</a>
+      <a href="painter-green-valley.html" onclick="toggleMenu()">Green Valley</a>
+    </div>
+    <a href="index.html#work" onclick="toggleMenu()">Our Work</a>
     <a href="index.html#quote" onclick="toggleMenu()">Get a Free Quote</a>
   </div>
 </header>
@@ -80,16 +129,16 @@
 
     <div class="faq">
       <details><summary>Do you serve all of Sahuarita?</summary><p>Yes — Rancho Sahuarita, Quail Creek, Madera Highlands, and the surrounding neighborhoods.</p></details>
-      <details><summary>How fast can you give me a quote?</summary><p>We respond to quote requests within one business day and schedule a free on-site estimate at your convenience.</p></details>
+      <details><summary>How fast can you give me a quote?</summary><p>We respond to quote requests within 48 hours and schedule a free on-site estimate at your convenience.</p></details>
       <details><summary>Need an electrician too?</summary><p>For wiring, panel upgrades, or EV chargers, we refer our customers to our trusted partner, <a href="https://www.tucsonbadgerelectric.com" target="_blank" rel="noopener">Tucson Badger Electric</a>.</p></details>
     </div>
 
     <span class="eyebrow" style="margin-top:40px;display:inline-block">Other Areas</span>
     <div class="chips">
-      <a href="painter-marana.html">Marana</a>
-      <a href="painter-oro-valley.html">Oro Valley</a>
+      <a href="painter-green-valley.html">Green Valley</a>
+      <a href="painter-corona-de-tucson.html">Corona de Tucson</a>
       <a href="painter-vail.html">Vail</a>
-      <a href="painter-catalina-foothills.html">Catalina Foothills</a>
+      <a href="index.html">Tucson</a>
     </div>
   </div>
 </section>
@@ -97,7 +146,7 @@
 <section class="cta">
   <div class="wrap">
     <h2>Free estimates for Sahuarita homeowners.</h2>
-    <p>Tell us about your project and we'll get back to you within one business day.</p>
+    <p>Tell us about your project and we'll get back to you within 48 hours.</p>
     <div class="hero-actions"><a class="btn btn-clay" href="index.html#quote">Get a Free Quote</a><a class="btn btn-ghost" href="tel:5204095786">Call (520) 409-5786</a></div>
   </div>
 </section>
@@ -119,11 +168,18 @@
       <li><a href="light-remodeling-tucson.html">Light Remodeling</a></li>
     </ul></div>
     <div><h4>Areas Served</h4><ul>
-      <li><a href="painter-marana.html">Marana</a></li>
       <li><a href="painter-oro-valley.html">Oro Valley</a></li>
-      <li><a href="painter-sahuarita.html">Sahuarita</a></li>
-      <li><a href="painter-vail.html">Vail</a></li>
       <li><a href="painter-catalina-foothills.html">Catalina Foothills</a></li>
+      <li><a href="painter-casas-adobes.html">Casas Adobes</a></li>
+      <li><a href="painter-tanque-verde.html">Tanque Verde</a></li>
+      <li><a href="painter-marana.html">Marana</a></li>
+      <li><a href="painter-catalina.html">Catalina</a></li>
+      <li><a href="painter-saddlebrooke.html">SaddleBrooke</a></li>
+      <li><a href="painter-vail.html">Vail</a></li>
+      <li><a href="painter-rita-ranch.html">Rita Ranch</a></li>
+      <li><a href="painter-corona-de-tucson.html">Corona de Tucson</a></li>
+      <li><a href="painter-sahuarita.html">Sahuarita</a></li>
+      <li><a href="painter-green-valley.html">Green Valley</a></li>
     </ul></div>
     <div><h4>Get in Touch</h4><ul>
       <li><a href="tel:5204095786">(520) 409-5786</a></li>

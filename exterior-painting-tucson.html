@@ -9,6 +9,9 @@
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="https://www.espinozapaints.com/exterior-painting-tucson.html" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Cormorant+Garamond:wght@600;700&display=swap" />
 <link rel="stylesheet" href="styles.css" />
 <meta property="og:image" content="https://www.espinozapaints.com/og-card.jpg" />
 <meta property="og:image:width" content="1200" />
@@ -35,20 +38,66 @@
       <img class="logo-img" src="logo.png" alt="Espinoza Painting & Drywall" />
     </a>
     <nav class="nav-links">
-      <a class="lnk" href="index.html#services">Services</a>
-      <a class="lnk" href="index.html#why">Why Us</a>
-      <a class="lnk" href="index.html#process">Process</a>
-      <a class="lnk" href="index.html#areas">Areas</a>
+      <div class="has-drop">
+        <a class="lnk drop-toggle" href="index.html#services">Services <span class="car">▾</span></a>
+        <div class="drop">
+      <a href="interior-painting-tucson.html">Interior Painting</a>
+      <a href="exterior-painting-tucson.html">Exterior Painting</a>
+      <a href="cabinet-refinishing-tucson.html">Cabinet Refinishing</a>
+      <a href="drywall-repair-tucson.html">Drywall Repair &amp; Install</a>
+      <a href="popcorn-ceiling-removal-tucson.html">Texture &amp; Popcorn Removal</a>
+      <a href="light-remodeling-tucson.html">Light Remodeling</a>
+        </div>
+      </div>
+      <div class="has-drop">
+        <a class="lnk drop-toggle" href="index.html#areas">Service Areas <span class="car">▾</span></a>
+        <div class="drop drop-wide">
+      <a href="index.html">Tucson</a>
+      <a href="painter-oro-valley.html">Oro Valley</a>
+      <a href="painter-catalina-foothills.html">Catalina Foothills</a>
+      <a href="painter-casas-adobes.html">Casas Adobes</a>
+      <a href="painter-tanque-verde.html">Tanque Verde</a>
+      <a href="painter-marana.html">Marana</a>
+      <a href="painter-catalina.html">Catalina</a>
+      <a href="painter-saddlebrooke.html">SaddleBrooke</a>
+      <a href="painter-vail.html">Vail</a>
+      <a href="painter-rita-ranch.html">Rita Ranch</a>
+      <a href="painter-corona-de-tucson.html">Corona de Tucson</a>
+      <a href="painter-sahuarita.html">Sahuarita</a>
+      <a href="painter-green-valley.html">Green Valley</a>
+        </div>
+      </div>
+      <a class="lnk" href="index.html#work">Our Work</a>
       <a class="nav-phone" href="tel:5204095786">(520) 409-5786</a>
       <a class="nav-cta" href="index.html#quote">Get a Free Quote</a>
     </nav>
     <button class="menu-btn" aria-label="Menu" onclick="toggleMenu()"><svg class="svgi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
   <div class="mobile-menu" id="mobileMenu">
-    <a href="index.html#services" onclick="toggleMenu()">Services</a>
-    <a href="index.html#why" onclick="toggleMenu()">Why Us</a>
-    <a href="index.html#process" onclick="toggleMenu()">Process</a>
-    <a href="index.html#areas" onclick="toggleMenu()">Areas</a>
+    <div class="mm-group"><span class="mm-h">Services</span>
+      <a href="interior-painting-tucson.html" onclick="toggleMenu()">Interior Painting</a>
+      <a href="exterior-painting-tucson.html" onclick="toggleMenu()">Exterior Painting</a>
+      <a href="cabinet-refinishing-tucson.html" onclick="toggleMenu()">Cabinet Refinishing</a>
+      <a href="drywall-repair-tucson.html" onclick="toggleMenu()">Drywall Repair &amp; Install</a>
+      <a href="popcorn-ceiling-removal-tucson.html" onclick="toggleMenu()">Texture &amp; Popcorn Removal</a>
+      <a href="light-remodeling-tucson.html" onclick="toggleMenu()">Light Remodeling</a>
+    </div>
+    <div class="mm-group"><span class="mm-h">Service Areas</span>
+      <a href="index.html" onclick="toggleMenu()">Tucson</a>
+      <a href="painter-oro-valley.html" onclick="toggleMenu()">Oro Valley</a>
+      <a href="painter-catalina-foothills.html" onclick="toggleMenu()">Catalina Foothills</a>
+      <a href="painter-casas-adobes.html" onclick="toggleMenu()">Casas Adobes</a>
+      <a href="painter-tanque-verde.html" onclick="toggleMenu()">Tanque Verde</a>
+      <a href="painter-marana.html" onclick="toggleMenu()">Marana</a>
+      <a href="painter-catalina.html" onclick="toggleMenu()">Catalina</a>
+      <a href="painter-saddlebrooke.html" onclick="toggleMenu()">SaddleBrooke</a>
+      <a href="painter-vail.html" onclick="toggleMenu()">Vail</a>
+      <a href="painter-rita-ranch.html" onclick="toggleMenu()">Rita Ranch</a>
+      <a href="painter-corona-de-tucson.html" onclick="toggleMenu()">Corona de Tucson</a>
+      <a href="painter-sahuarita.html" onclick="toggleMenu()">Sahuarita</a>
+      <a href="painter-green-valley.html" onclick="toggleMenu()">Green Valley</a>
+    </div>
+    <a href="index.html#work" onclick="toggleMenu()">Our Work</a>
     <a href="index.html#quote" onclick="toggleMenu()">Get a Free Quote</a>
   </div>
 </header>
@@ -88,7 +137,28 @@
     </div>
 
     <span class="eyebrow" style="margin-top:48px;display:inline-block">Common Questions</span>
+    <div class="prose">
+      <h2>How we handle your exterior repaint</h2>
+      <p>Arizona sun is hard on exteriors, so proper prep is most of the job. Here's our process:</p>
+    </div>
+    <ul class="checks">
+      <li>Inspect &amp; quote &mdash; we check stucco, trim, fascia and problem areas, then provide a written quote.</li>
+      <li>Wash &amp; prep &mdash; pressure wash the surface, scrape and sand failing paint, patch stucco cracks, caulk gaps, and spot-prime bare areas.</li>
+      <li>Mask &amp; protect &mdash; windows, roofline, fixtures and landscaping are covered before anything is sprayed.</li>
+      <li>Paint &mdash; two coats of quality exterior coating, sprayed and back-rolled for even coverage and a finish that bonds and lasts.</li>
+      <li>Final inspection &mdash; we walk the exterior with you to make sure every edge and detail is right.</li>
+    </ul>
+    <div class="prose">
+      <h3>What affects the price</h3>
+      <p>Exterior pricing depends on the size and number of stories of your home, the condition of the stucco or siding, how much crack repair and prep is required, the number of colors, and access around the property. We'll give you a clear written quote after seeing the home in person.</p>
+      <h3>Built for the Tucson sun</h3>
+      <p>South- and west-facing walls take brutal UV year-round. We use quality, UV-stable acrylic and elastomeric coatings rated for desert conditions, and we schedule exterior work for the cooler, milder parts of the day and year so the paint cures properly.</p>
+    </div>
+
     <div class="faq">
+      <details><summary>What time of year is best to paint a house exterior in Tucson?</summary><p>Fall, winter, and spring are ideal &mdash; mild temperatures let the paint cure properly. We avoid painting in the peak heat of midsummer afternoons and work earlier in the day when needed.</p></details>
+      <details><summary>How long will exterior paint last in Arizona?</summary><p>With proper prep and quality coatings, a good exterior repaint typically holds up well for many years. Sun-exposed walls always weather first, which is exactly why surface prep and the right product matter so much out here.</p></details>
+      
       <details><summary>How often should I repaint my home's exterior in Tucson?</summary><p>In Arizona's intense sun, most stucco exteriors do well with a quality repaint every 7–10 years. Proper prep and premium paint make a big difference in how long it lasts.</p></details>
       <details><summary>Do you paint stucco and apply elastomeric coatings?</summary><p>Yes. We paint stucco, siding, trim, and fences, and can apply elastomeric coatings that bridge hairline cracks and seal against moisture.</p></details>
       <details><summary>What prep do you do before painting?</summary><p>We pressure wash, patch cracks, caulk gaps, seal bare spots, and prime as needed. Skipping prep is why cheap paint jobs fail — we don't skip it.</p></details>
@@ -130,11 +200,18 @@
       <li><a href="light-remodeling-tucson.html">Light Remodeling</a></li>
     </ul></div>
     <div><h4>Areas Served</h4><ul>
-      <li><a href="painter-marana.html">Marana</a></li>
       <li><a href="painter-oro-valley.html">Oro Valley</a></li>
-      <li><a href="painter-sahuarita.html">Sahuarita</a></li>
-      <li><a href="painter-vail.html">Vail</a></li>
       <li><a href="painter-catalina-foothills.html">Catalina Foothills</a></li>
+      <li><a href="painter-casas-adobes.html">Casas Adobes</a></li>
+      <li><a href="painter-tanque-verde.html">Tanque Verde</a></li>
+      <li><a href="painter-marana.html">Marana</a></li>
+      <li><a href="painter-catalina.html">Catalina</a></li>
+      <li><a href="painter-saddlebrooke.html">SaddleBrooke</a></li>
+      <li><a href="painter-vail.html">Vail</a></li>
+      <li><a href="painter-rita-ranch.html">Rita Ranch</a></li>
+      <li><a href="painter-corona-de-tucson.html">Corona de Tucson</a></li>
+      <li><a href="painter-sahuarita.html">Sahuarita</a></li>
+      <li><a href="painter-green-valley.html">Green Valley</a></li>
     </ul></div>
     <div><h4>Get in Touch</h4><ul>
       <li><a href="tel:5204095786">(520) 409-5786</a></li>

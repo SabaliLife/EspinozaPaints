@@ -9,6 +9,9 @@
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="https://www.espinozapaints.com/" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Cormorant+Garamond:wght@600;700&display=swap" />
 <link rel="stylesheet" href="styles.css" />
 <meta property="og:image" content="https://www.espinozapaints.com/og-card.jpg" />
 <meta property="og:image:width" content="1200" />
@@ -26,7 +29,7 @@
   "description":"Family-owned residential painting and drywall serving Tucson, AZ and surrounding areas.",
   "telephone":"(520) 409-5786","email":"info@espinozapaints.com",
   "url":"https://www.espinozapaints.com/",
-  "areaServed":["Tucson","Marana","Oro Valley","Sahuarita","Vail","Catalina Foothills"],
+  "areaServed":["Tucson","Marana","Oro Valley","Sahuarita","Vail","Catalina Foothills","Green Valley","SaddleBrooke","Catalina","Casas Adobes","Tanque Verde","Rita Ranch","Corona de Tucson"],
   "address":{"@type":"PostalAddress","addressLocality":"Tucson","addressRegion":"AZ","addressCountry":"US"},
   "priceRange":"$$"
 }
@@ -41,26 +44,72 @@
       <img class="logo-img" src="logo.png" alt="Espinoza Painting & Drywall" />
     </a>
     <nav class="nav-links">
-      <a class="lnk" href="#services">Services</a>
+      <div class="has-drop">
+        <a class="lnk drop-toggle" href="#services">Services <span class="car">▾</span></a>
+        <div class="drop">
+      <a href="interior-painting-tucson.html">Interior Painting</a>
+      <a href="exterior-painting-tucson.html">Exterior Painting</a>
+      <a href="cabinet-refinishing-tucson.html">Cabinet Refinishing</a>
+      <a href="drywall-repair-tucson.html">Drywall Repair &amp; Install</a>
+      <a href="popcorn-ceiling-removal-tucson.html">Texture &amp; Popcorn Removal</a>
+      <a href="light-remodeling-tucson.html">Light Remodeling</a>
+        </div>
+      </div>
+      <div class="has-drop">
+        <a class="lnk drop-toggle" href="#areas">Service Areas <span class="car">▾</span></a>
+        <div class="drop drop-wide">
+      <a href="index.html">Tucson</a>
+      <a href="painter-oro-valley.html">Oro Valley</a>
+      <a href="painter-catalina-foothills.html">Catalina Foothills</a>
+      <a href="painter-casas-adobes.html">Casas Adobes</a>
+      <a href="painter-tanque-verde.html">Tanque Verde</a>
+      <a href="painter-marana.html">Marana</a>
+      <a href="painter-catalina.html">Catalina</a>
+      <a href="painter-saddlebrooke.html">SaddleBrooke</a>
+      <a href="painter-vail.html">Vail</a>
+      <a href="painter-rita-ranch.html">Rita Ranch</a>
+      <a href="painter-corona-de-tucson.html">Corona de Tucson</a>
+      <a href="painter-sahuarita.html">Sahuarita</a>
+      <a href="painter-green-valley.html">Green Valley</a>
+        </div>
+      </div>
       <a class="lnk" href="#work">Our Work</a>
-      <a class="lnk" href="#process">Process</a>
-      <a class="lnk" href="#areas">Service Area</a>
       <a class="nav-phone" href="tel:5204095786">(520) 409-5786</a>
-      <a class="nav-cta" href="#estimate">Free Estimate</a>
+      <a class="nav-cta" href="#quote">Get a Free Quote</a>
     </nav>
     <button class="menu-btn" aria-label="Menu" onclick="toggleMenu()"><svg class="svgi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
   <div class="mobile-menu" id="mobileMenu">
-    <a href="#services" onclick="toggleMenu()">Services</a>
+    <div class="mm-group"><span class="mm-h">Services</span>
+      <a href="interior-painting-tucson.html" onclick="toggleMenu()">Interior Painting</a>
+      <a href="exterior-painting-tucson.html" onclick="toggleMenu()">Exterior Painting</a>
+      <a href="cabinet-refinishing-tucson.html" onclick="toggleMenu()">Cabinet Refinishing</a>
+      <a href="drywall-repair-tucson.html" onclick="toggleMenu()">Drywall Repair &amp; Install</a>
+      <a href="popcorn-ceiling-removal-tucson.html" onclick="toggleMenu()">Texture &amp; Popcorn Removal</a>
+      <a href="light-remodeling-tucson.html" onclick="toggleMenu()">Light Remodeling</a>
+    </div>
+    <div class="mm-group"><span class="mm-h">Service Areas</span>
+      <a href="index.html" onclick="toggleMenu()">Tucson</a>
+      <a href="painter-oro-valley.html" onclick="toggleMenu()">Oro Valley</a>
+      <a href="painter-catalina-foothills.html" onclick="toggleMenu()">Catalina Foothills</a>
+      <a href="painter-casas-adobes.html" onclick="toggleMenu()">Casas Adobes</a>
+      <a href="painter-tanque-verde.html" onclick="toggleMenu()">Tanque Verde</a>
+      <a href="painter-marana.html" onclick="toggleMenu()">Marana</a>
+      <a href="painter-catalina.html" onclick="toggleMenu()">Catalina</a>
+      <a href="painter-saddlebrooke.html" onclick="toggleMenu()">SaddleBrooke</a>
+      <a href="painter-vail.html" onclick="toggleMenu()">Vail</a>
+      <a href="painter-rita-ranch.html" onclick="toggleMenu()">Rita Ranch</a>
+      <a href="painter-corona-de-tucson.html" onclick="toggleMenu()">Corona de Tucson</a>
+      <a href="painter-sahuarita.html" onclick="toggleMenu()">Sahuarita</a>
+      <a href="painter-green-valley.html" onclick="toggleMenu()">Green Valley</a>
+    </div>
     <a href="#work" onclick="toggleMenu()">Our Work</a>
-    <a href="#process" onclick="toggleMenu()">Process</a>
-    <a href="#areas" onclick="toggleMenu()">Service Area</a>
-    <a href="#estimate" onclick="toggleMenu()">Free Estimate</a>
+    <a href="#quote" onclick="toggleMenu()">Get a Free Quote</a>
   </div>
 </header>
 
 <section class="hero">
-  <div class="bg" style="background:url('hero.jpg') center/cover no-repeat"></div>
+  <div class="bg"></div>
   <div class="scrim"></div>
   <div class="wrap">
     <div class="inner">
@@ -68,7 +117,7 @@
       <h1>Paint &amp; drywall,<span class="cop">done the right way.</span></h1>
       <p class="lead">Residential interior &amp; exterior painting, cabinet refinishing, drywall, and light remodeling across Tucson and the surrounding towns. Honest quotes, careful work, and a finish you'll be proud of — from a family company.</p>
       <div class="hero-actions">
-        <a class="btn btn-clay" href="#estimate">Get a Free Estimate</a>
+        <a class="btn btn-clay" href="#quote">Get a Free Estimate</a>
         <a class="btn btn-ghost" href="tel:5204095786">Call (520) 409-5786</a>
       </div>
       <p class="hero-sub">
@@ -98,12 +147,12 @@
     <h2 class="reveal">Every coat, patch &amp; finish your home needs.</h2>
     <p class="lead-p reveal">Six core services, handled start to finish by the same family crew. Tap any to learn more.</p>
     <div class="svc-grid">
-      <a class="svc reveal" href="interior-painting-tucson.html"><span class="svc-frame"><span class="svc-img" style="--i:url('interior.jpg')"></span></span><span class="svc-title">Interior Painting</span></a>
-      <a class="svc reveal d1" href="exterior-painting-tucson.html"><span class="svc-frame"><span class="svc-img" style="--i:url('exterior.jpg')"></span></span><span class="svc-title">Exterior Painting</span></a>
-      <a class="svc reveal d2" href="cabinet-refinishing-tucson.html"><span class="svc-frame"><span class="svc-img" style="--i:url('cabinets.jpg')"></span></span><span class="svc-title">Cabinet Refinishing</span></a>
-      <a class="svc reveal d3" href="drywall-repair-tucson.html"><span class="svc-frame"><span class="svc-img" style="--i:url('drywall.jpg')"></span></span><span class="svc-title">Drywall Repair &amp; Install</span></a>
-      <a class="svc reveal d4" href="popcorn-ceiling-removal-tucson.html"><span class="svc-frame"><span class="svc-img" style="--i:url('texture.jpg')"></span></span><span class="svc-title">Texture &amp; Popcorn Removal</span></a>
-      <a class="svc reveal d5" href="light-remodeling-tucson.html"><span class="svc-frame"><span class="svc-img" style="--i:url('remodel.jpg')"></span></span><span class="svc-title">Light Remodeling</span></a>
+      <a class="svc reveal" href="interior-painting-tucson.html"><span class="svc-frame"><span class="svc-img" style="--i:image-set(url('interior.webp') type('image/webp'),url('interior.jpg') type('image/jpeg'))"></span></span><span class="svc-title">Interior Painting</span></a>
+      <a class="svc reveal d1" href="exterior-painting-tucson.html"><span class="svc-frame"><span class="svc-img" style="--i:image-set(url('exterior.webp') type('image/webp'),url('exterior.jpg') type('image/jpeg'))"></span></span><span class="svc-title">Exterior Painting</span></a>
+      <a class="svc reveal d2" href="cabinet-refinishing-tucson.html"><span class="svc-frame"><span class="svc-img" style="--i:image-set(url('cabinets.webp') type('image/webp'),url('cabinets.jpg') type('image/jpeg'))"></span></span><span class="svc-title">Cabinet Refinishing</span></a>
+      <a class="svc reveal d3" href="drywall-repair-tucson.html"><span class="svc-frame"><span class="svc-img" style="--i:image-set(url('drywall.webp') type('image/webp'),url('drywall.jpg') type('image/jpeg'))"></span></span><span class="svc-title">Drywall Repair &amp; Install</span></a>
+      <a class="svc reveal d4" href="popcorn-ceiling-removal-tucson.html"><span class="svc-frame"><span class="svc-img" style="--i:image-set(url('texture.webp') type('image/webp'),url('texture.jpg') type('image/jpeg'))"></span></span><span class="svc-title">Texture &amp; Popcorn Removal</span></a>
+      <a class="svc reveal d5" href="light-remodeling-tucson.html"><span class="svc-frame"><span class="svc-img" style="--i:image-set(url('remodel.webp') type('image/webp'),url('remodel.jpg') type('image/jpeg'))"></span></span><span class="svc-title">Light Remodeling</span></a>
     </div>
   </div>
 </section>
@@ -139,7 +188,7 @@
     <span class="eyebrow">Our Process</span>
     <h2 class="reveal">From first call to final coat.</h2>
     <div class="proc">
-      <div class="p reveal"><img class="pic" src="checklist.webp" alt="Request a quote clipboard" loading="lazy" /><div class="n">STEP 1</div><h3>Request a Quote</h3><p>Call or fill out the form. We reply within one business day.</p></div>
+      <div class="p reveal"><img class="pic" src="checklist.webp" alt="Request a quote clipboard" loading="lazy" /><div class="n">STEP 1</div><h3>Request a Quote</h3><p>Call or fill out the form. We reply within 48 hours.</p></div>
       <div class="p reveal d1"><img class="pic" src="scheduling.webp" alt="Scheduling calendar" loading="lazy" /><div class="n">STEP 2</div><h3>Schedule Your Project</h3><p>Free on-site estimate and a clear written quote.</p></div>
       <div class="p reveal d2"><img class="pic" src="paint-roller.webp" alt="Paint roller" loading="lazy" /><div class="n">STEP 3</div><h3>Expert Execution</h3><p>Careful prep, premium paint, tidy site every day.</p></div>
       <div class="p reveal d3"><img class="pic" src="final-inspection.webp" alt="Final inspection" loading="lazy" /><div class="n">STEP 4</div><h3>Enjoy the Results</h3><p>Final walkthrough together — you're not done till you're happy.</p></div>
@@ -154,11 +203,11 @@
     <h2 class="reveal">Real homes. Real finishes.</h2>
     <p class="lead-p reveal">A few recent Espinoza projects around Tucson — tap any photo to view it larger.</p>
     <div class="proj-grid" id="projGrid">
-      <div class="proj reveal" data-src="work-media-wall.jpg" data-label="Custom built-in media wall &amp; linear fireplace"><img src="work-media-wall.jpg" alt="Custom built-in media wall with slat accent and linear fireplace" loading="lazy" /><div class="meta">Built-in &amp; carpentry</div></div>
-      <div class="proj reveal d1" data-src="work-open-living.jpg" data-label="Open-concept living &amp; kitchen remodel"><img src="work-open-living.jpg" alt="Open-concept living room and kitchen remodel" loading="lazy" /><div class="meta">Remodel &amp; paint</div></div>
-      <div class="proj reveal d2" data-src="work-kitchen.jpg" data-label="Kitchen remodel with floating shelves"><img src="work-kitchen.jpg" alt="Kitchen remodel with island and floating shelves" loading="lazy" /><div class="meta">Kitchen</div></div>
-      <div class="proj reveal d3" data-src="work-living.jpg" data-label="Freshly painted living space"><img src="work-living.jpg" alt="Freshly painted open living space with tile floor" loading="lazy" /><div class="meta">Interior paint</div></div>
-      <div class="proj reveal d4" data-src="work-hallway.jpg" data-label="Hallway, archway &amp; barn-door finish"><img src="work-hallway.jpg" alt="Finished hallway with archway and barn door" loading="lazy" /><div class="meta">Interior</div></div>
+      <div class="proj reveal" data-src="work-media-wall.jpg" data-label="Custom built-in media wall &amp; linear fireplace"><picture><source srcset="work-media-wall.webp" type="image/webp"><img src="work-media-wall.jpg" alt="Custom built-in media wall with slat accent and linear fireplace" loading="lazy" decoding="async" /></picture><div class="meta">Built-in &amp; carpentry</div></div>
+      <div class="proj reveal d1" data-src="work-open-living.jpg" data-label="Open-concept living &amp; kitchen remodel"><picture><source srcset="work-open-living.webp" type="image/webp"><img src="work-open-living.jpg" alt="Open-concept living room and kitchen remodel" loading="lazy" decoding="async" /></picture><div class="meta">Remodel &amp; paint</div></div>
+      <div class="proj reveal d2" data-src="work-kitchen.jpg" data-label="Kitchen remodel with floating shelves"><picture><source srcset="work-kitchen.webp" type="image/webp"><img src="work-kitchen.jpg" alt="Kitchen remodel with island and floating shelves" loading="lazy" decoding="async" /></picture><div class="meta">Kitchen</div></div>
+      <div class="proj reveal d3" data-src="work-living.jpg" data-label="Freshly painted living space"><picture><source srcset="work-living.webp" type="image/webp"><img src="work-living.jpg" alt="Freshly painted open living space with tile floor" loading="lazy" decoding="async" /></picture><div class="meta">Interior paint</div></div>
+      <div class="proj reveal d4" data-src="work-hallway.jpg" data-label="Hallway, archway &amp; barn-door finish"><picture><source srcset="work-hallway.webp" type="image/webp"><img src="work-hallway.jpg" alt="Finished hallway with archway and barn door" loading="lazy" decoding="async" /></picture><div class="meta">Interior</div></div>
     </div>
   </div>
 </section>
@@ -175,11 +224,18 @@
         <h3><span class="pin"><svg class="svgi" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 00-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 00-7-7zm0 9.6A2.6 2.6 0 1112 6.4a2.6 2.6 0 010 5.2z"/></svg></span>Tucson &amp; Surrounding Areas</h3>
         <p>Local crew, local knowledge. Tap your town:</p>
         <div class="chips" style="margin-top:14px">
-          <a href="painter-marana.html">Marana</a>
           <a href="painter-oro-valley.html">Oro Valley</a>
-          <a href="painter-sahuarita.html">Sahuarita</a>
-          <a href="painter-vail.html">Vail</a>
           <a href="painter-catalina-foothills.html">Catalina Foothills</a>
+          <a href="painter-casas-adobes.html">Casas Adobes</a>
+          <a href="painter-tanque-verde.html">Tanque Verde</a>
+          <a href="painter-marana.html">Marana</a>
+          <a href="painter-catalina.html">Catalina</a>
+          <a href="painter-saddlebrooke.html">SaddleBrooke</a>
+          <a href="painter-vail.html">Vail</a>
+          <a href="painter-rita-ranch.html">Rita Ranch</a>
+          <a href="painter-corona-de-tucson.html">Corona de Tucson</a>
+          <a href="painter-sahuarita.html">Sahuarita</a>
+          <a href="painter-green-valley.html">Green Valley</a>
         </div>
       </div>
     </div>
@@ -187,12 +243,12 @@
 </section>
 
 <!-- Estimate / contact -->
-<section class="sec" id="estimate">
+<section class="sec" id="quote">
   <div class="wrap contact-grid">
     <div>
       <span class="eyebrow">Get Started</span>
       <h2 class="reveal">Request your free estimate.</h2>
-      <p class="contact-lead reveal">Whether it's a single room, the whole house, tired cabinets, or a wall that needs patching — fill out the form and we'll get back to you within one business day with next steps and a free estimate.</p>
+      <p class="contact-lead reveal">Whether it's a single room, the whole house, tired cabinets, or a wall that needs patching — fill out the form and we'll get back to you within 48 hours with next steps and a free estimate.</p>
       <div class="info">
         <a href="tel:5204095786" class="reveal"><span class="ic"><svg class="svgi" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15 15 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11 11 0 003.4.55 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11 11 0 00.55 3.4 1 1 0 01-.25 1z"/></svg></span><span><small>Call or text</small><b>(520) 409-5786</b></span></a>
         <a href="mailto:info@espinozapaints.com" class="reveal d1"><span class="ic"><svg class="svgi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7.5l8.5 6 8.5-6"/></svg></span><span><small>Email</small><b>info@espinozapaints.com</b></span></a>
@@ -201,7 +257,7 @@
       <div class="estmark reveal d3">
         <div class="m"><img src="measurement-estimate.webp" alt="Measuring the scope" loading="lazy" /><span><b>We measure the scope</b>Accurate, on-site</span></div>
         <div class="m"><img src="written-quote.webp" alt="Written quote" loading="lazy" /><span><b>Clear written pricing</b>No surprises</span></div>
-        <div class="m"><img src="phone.webp" alt="Phone" loading="lazy" /><span><b>Fast to respond</b>Within one business day</span></div>
+        <div class="m"><img src="phone.webp" alt="Phone" loading="lazy" /><span><b>Fast to respond</b>Within 48 hours</span></div>
       </div>
     </div>
     <div class="reveal d1">
@@ -234,12 +290,12 @@
         </div>
         <div class="field"><label for="details">Project details</label><textarea id="details" name="Details" rows="4" placeholder="Rooms, square footage, colors, anything that helps us scope the job…"></textarea></div>
         <button class="btn btn-clay submit" type="submit" id="submitBtn">Request My Free Estimate →</button>
-        <p class="form-note">We respond within one business day. No spam, ever.</p>
+        <p class="form-note">We respond within 48 hours. No spam, ever.</p>
       </form>
       <div class="success" id="formSuccess">
         <div class="check"><svg class="svgi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg></div>
         <h3 style="font-size:1.3rem">Request received</h3>
-        <p style="margin-top:8px">Thanks — we'll be in touch within one business day to set up your free estimate.</p>
+        <p style="margin-top:8px">Thanks — we'll be in touch within 48 hours to set up your free estimate.</p>
       </div>
     </div>
   </div>
@@ -267,11 +323,18 @@
     <div>
       <h4>Service Area</h4>
       <ul>
-        <li><a href="painter-marana.html">Marana</a></li>
         <li><a href="painter-oro-valley.html">Oro Valley</a></li>
-        <li><a href="painter-sahuarita.html">Sahuarita</a></li>
-        <li><a href="painter-vail.html">Vail</a></li>
         <li><a href="painter-catalina-foothills.html">Catalina Foothills</a></li>
+        <li><a href="painter-casas-adobes.html">Casas Adobes</a></li>
+        <li><a href="painter-tanque-verde.html">Tanque Verde</a></li>
+        <li><a href="painter-marana.html">Marana</a></li>
+        <li><a href="painter-catalina.html">Catalina</a></li>
+        <li><a href="painter-saddlebrooke.html">SaddleBrooke</a></li>
+        <li><a href="painter-vail.html">Vail</a></li>
+        <li><a href="painter-rita-ranch.html">Rita Ranch</a></li>
+        <li><a href="painter-corona-de-tucson.html">Corona de Tucson</a></li>
+        <li><a href="painter-sahuarita.html">Sahuarita</a></li>
+        <li><a href="painter-green-valley.html">Green Valley</a></li>
       </ul>
     </div>
     <div>
@@ -279,7 +342,7 @@
       <ul>
         <li><a href="tel:5204095786">(520) 409-5786</a></li>
         <li><a href="mailto:info@espinozapaints.com">info@espinozapaints.com</a></li>
-        <li><a href="#estimate">Free Estimate</a></li>
+        <li><a href="#quote">Free Estimate</a></li>
         <li><a href="https://www.tucsonbadgerelectric.com" target="_blank" rel="noopener">Partner: Tucson Badger Electric</a></li>
       </ul>
     </div>
@@ -294,7 +357,7 @@
 
 <div class="callbar">
   <a class="call" href="tel:5204095786"><svg class="svgi" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15 15 0 006.6 6.6l2.2-2.2a1 1 0 011-.25 11 11 0 003.4.55 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11 11 0 00.55 3.4 1 1 0 01-.25 1z"/></svg> Call Now</a>
-  <a class="quote" href="#estimate">Free Estimate</a>
+  <a class="quote" href="#quote">Free Estimate</a>
 </div>
 
 <script>
